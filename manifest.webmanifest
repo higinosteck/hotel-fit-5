@@ -3,6 +3,7 @@
   "short_name":"Hotel Fit 5",
   "description":"Treinos guiados de 5 minutos para fazer no quarto de hotel.",
   "lang":"pt-BR",
+  "dir":"ltr",
   "start_url":"./",
   "scope":"./",
   "display":"standalone",

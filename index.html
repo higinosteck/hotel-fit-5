@@ -1,73 +1,20 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#10261f">
-  <meta name="description" content="Treinos guiados de 5 minutos para fazer no quarto de hotel.">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icons/icon-192.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10261f"><meta name="description" content="Treinos guiados de 5 minutos para viagens.">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="guide.css">
   <title>Hotel Fit 5</title>
 </head>
-<body>
-  <main class="app">
-    <header>
-      <div><p class="eyebrow">HOTEL FIT 5</p><h1>Seu treino cabe na viagem.</h1></div>
-      <button id="installButton" class="ghost hidden">Instalar</button>
-    </header>
-
-    <section id="homeView">
-      <div class="hero card">
-        <p id="dayLabel" class="muted">DIA 1 DE 30</p>
-        <div class="time">5:00</div>
-        <h2>Treino de hoje</h2>
-        <p>Sem equipamento. Silencioso e feito para o quarto de hotel.</p>
-        <button id="startButton" class="primary">Começar treino</button>
-      </div>
-
-      <div class="level card">
-        <label for="levelSelect">Seu nível</label>
-        <select id="levelSelect">
-          <option value="iniciante">Iniciante</option>
-          <option value="intermediario">Intermediário</option>
-          <option value="avancado">Avançado</option>
-        </select>
-      </div>
-
-      <div class="stats">
-        <div class="card"><strong id="completedCount">0</strong><span>treinos</span></div>
-        <div class="card"><strong id="streakCount">0</strong><span>dias seguidos</span></div>
-      </div>
-      <p class="safety">Interrompa se sentir dor, tontura ou falta de ar fora do normal.</p>
-    </section>
-
-    <section id="workoutView" class="workout hidden" aria-live="polite">
-      <button id="closeButton" class="close" aria-label="Encerrar treino">×</button>
-      <p id="phaseLabel" class="eyebrow">PREPARE-SE</p>
-      <div class="timer-ring"><span id="timer">0:30</span></div>
-      <h2 id="exerciseName">Marcha ativa</h2>
-      <p id="exerciseTip">Mova os braços e mantenha a postura alta.</p>
-      <p id="nextExercise" class="muted">Próximo: Agachamento</p>
-      <div class="controls">
-        <button id="backButton" class="ghost">Voltar</button>
-        <button id="pauseButton" class="primary">Pausar</button>
-        <button id="skipButton" class="ghost">Avançar</button>
-      </div>
-      <div id="progressDots" class="dots"></div>
-    </section>
-
-    <section id="completeView" class="complete hidden">
-      <div class="check">✓</div>
-      <p class="eyebrow">TREINO CONCLUÍDO</p>
-      <h2>Você reservou 5 minutos para si.</h2>
-      <p>Como foi o esforço?</p>
-      <div class="effort">
-        <button data-effort="leve">Leve</button><button data-effort="ideal">Ideal</button><button data-effort="intenso">Intenso</button>
-      </div>
-      <button id="doneButton" class="primary">Concluir</button>
-    </section>
-  </main>
-  <script src="app.js" defer></script>
-</body>
-</html>
+<body><main class="app">
+  <header><div><p class="eyebrow">HOTEL FIT 5</p><h1 data-i18n="tagline">Seu treino cabe na viagem.</h1></div><div class="top-actions"><button id="languageButton" class="ghost small">EN</button><button id="installButton" class="ghost small hidden" data-i18n="install">Instalar</button></div></header>
+  <section id="homeView">
+    <div class="hero card"><p id="dayLabel" class="muted"></p><div class="time">5:00</div><h2 data-i18n="today">Treino de hoje</h2><p data-i18n="promise">Sem equipamento. Silencioso e feito para o quarto de hotel.</p><button id="startButton" class="primary" data-i18n="start">Começar treino</button></div>
+    <div class="level card"><label for="levelSelect" data-i18n="yourLevel">Seu nível</label><select id="levelSelect"><option value="beginner" data-i18n="beginner">Iniciante</option><option value="intermediate" data-i18n="intermediate">Intermediário</option><option value="advanced" data-i18n="advanced">Avançado</option></select></div>
+    <div class="stats"><div class="card"><strong id="completedCount">0</strong><span data-i18n="workouts">treinos</span></div><div class="card"><strong id="streakCount">0</strong><span data-i18n="streak">dias seguidos</span></div></div><p class="safety" data-i18n="safety">Interrompa se sentir dor, tontura ou falta de ar fora do normal.</p>
+  </section>
+  <section id="workoutView" class="workout hidden" aria-live="polite"><button id="closeButton" class="close" aria-label="Fechar">×</button><p id="phaseLabel" class="eyebrow"></p><div class="timer-ring"><span id="timer">0:30</span></div><h2 id="exerciseName"></h2><p id="exerciseTip"></p><button id="howButton" class="how"><span>ⓘ</span> <span data-i18n="howTo">Como fazer</span></button><p id="nextExercise" class="muted"></p><div class="controls"><button id="backButton" class="ghost" data-i18n="back">Voltar</button><button id="pauseButton" class="primary" data-i18n="pause">Pausar</button><button id="skipButton" class="ghost" data-i18n="skip">Avançar</button></div><div id="progressDots" class="dots"></div></section>
+  <section id="completeView" class="complete hidden"><div class="check">✓</div><p class="eyebrow" data-i18n="finished">TREINO CONCLUÍDO</p><h2 data-i18n="success">Você reservou 5 minutos para si.</h2><p data-i18n="effort">Como foi o esforço?</p><div class="effort"><button data-effort="light" data-i18n="light">Leve</button><button data-effort="ideal" data-i18n="ideal">Ideal</button><button data-effort="hard" data-i18n="hard">Intenso</button></div><button id="doneButton" class="primary" data-i18n="done">Concluir</button></section>
+</main>
+<div id="guideModal" class="modal hidden" role="dialog" aria-modal="true"><div class="modal-card"><button id="closeGuide" class="close modal-close">×</button><div id="movementGraphic" class="movement"></div><p class="eyebrow" data-i18n="guide">GUIA DO EXERCÍCIO</p><h2 id="guideName"></h2><p id="guideDescription"></p><div class="guide-grid"><div><strong data-i18n="form">Postura</strong><p id="guideForm"></p></div><div><strong data-i18n="avoid">Evite</strong><p id="guideAvoid"></p></div></div><button id="resumeGuide" class="primary" data-i18n="understood">Entendi</button></div></div>
+<script src="app.js" defer></script></body></html>
